@@ -75,6 +75,10 @@ I studied **RPL** as a point of comparison for my SD-IoT routing design. RPL gro
 
 I learned to trace a route decision back to node observations and investigate whether variation came from the network or the measurement. To justify a defensive response, the controller needs enough evidence to distinguish an ordinary connectivity change from a security problem. Chapter 8 reports routing performance, and the archived results do not provide per-threat detection or mitigation metrics. [IETF routing threat terminology (RFC 7416)](https://www.rfc-editor.org/rfc/rfc7416.html)
 
+### What the recovered archive supports
+
+The archive contains a single-hop Cooja performance scenario and separate regular and simulation test node trees. The performance records include 32 text log files across 11 run directories, with alternate exports of some runs. The workbook covers convergence, packet loss, control overhead, rule installation and delay. The recovered records do not map those measurements to individual attack scenarios. The wormhole paper preserved with the thesis is a literature reference. Chapter 9 identifies wormhole coverage as future work.
+
 ## What the thesis recorded
 
 Table 8.2 reports packet delivery for **eight simulated Tmote Sky motes**, **30-minute simulations** and **ten reported entries per topology**. The simulator's transmission and reception success settings were idealized at 100%. The means below are descriptive calculations from those entries.
@@ -84,6 +88,10 @@ Table 8.2 reports packet delivery for **eight simulated Tmote Sky motes**, **30-
 | Single-hop mesh | 99.0% | 97.61% to 100.00% |
 | Multi-hop arrangement 1 | 73.1% | 68.09% to 77.14% |
 | Multi-hop arrangement 2 | 79.7% | 73.80% to 82.38% |
+
+### Handling ordinary topology changes
+
+I checked mote availability across the three topologies and measured how long the controller took to register a mote being removed or added. I used the controller's online and offline status and its network graph to observe the changes. These tests helped me examine how the controller responds to routine topology changes, which can also produce anomalies. See Chapter 8, printed pages 103 to 107, including Tables 8.14 and 8.15.
 
 The table shows why topology needs to be part of the experiment design. Packet delivery differed across the three arrangements before drawing any conclusion about a security control. Table 8.1 also records an anomalous convergence result. The thesis identifies clock synchronization and controller startup as possible contributors. The recovered source and measurement files include differing configurations that still need to be matched to individual runs. The values here describe the archived simulation and have not been independently reproduced. Detection accuracy, false isolation and deployment performance remain separate questions.
 
