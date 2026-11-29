@@ -32,7 +32,7 @@ This research examines how session-lifecycle conditions are described in vulnera
 
 **FARIDA · MSc research in IoT routing security**
 
-I developed FARIDA for my 2019 FAST-NUCES research on routing security in low-power IoT networks and earned an **A in MS Thesis II**. View the three original topology figures, the Java and Contiki archive evidence, and the packet-delivery results. [Read the FARIDA case study](research/farida.md)
+I developed FARIDA for my 2019 FAST-NUCES research on routing security in low-power IoT networks and earned an **A in MS Thesis II**. The case study shows the original network layouts, the Java and Contiki evidence, which routing threats the thesis covered, and how the work led to a machine-learning research proposal. [Read the FARIDA case study](research/farida.md)
 
 ## Choose your starting point
 

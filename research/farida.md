@@ -52,9 +52,16 @@ Conceptual view adapted from the thesis. SDN-WISE, Contiki and Cooja are upstrea
 
 [Upstream SDN-WISE controller integration](https://github.com/hieunq95/sdn-wise-trickle/tree/master/contiki/tools/sdnwise-controller)
 
-## What I learned about IoT routing security
+## Routing threats I studied
 
-I studied sinkhole and HELLO-flood scenarios as routing and neighbour-discovery risks. I learned to trace a route decision back to node observations, compare packet delivery across topologies, and investigate when variation came from the network or the measurement. For a defensive system, the hard part is deciding whether a legitimate change in connectivity could explain an unusual observation before isolating a node.
+| Topic | Evidence in the 2019 thesis |
+| --- | --- |
+| Sinkhole defence | Chapter 6 describes the controller-side defence and coordinated response in the simulated network, printed pp. 64 to 70. |
+| HELLO flood | Section 6.8 documents a simulation scenario for signalling and neighbour-discovery risk, printed p. 69. |
+| Blackhole, rank attacks and denial of service | Chapter 3 discusses these in prior work, printed pp. 36 and 38. |
+| Wormhole, Sybil and ID cloning | Chapter 9 identifies these as potential extensions, printed p. 109. |
+
+I learned to trace a route decision back to node observations and investigate whether variation came from the network or the measurement. To justify a defensive response, the controller needs enough evidence to distinguish an ordinary connectivity change from a security problem. Chapter 8 reports routing performance, and the archived results do not provide per-threat detection or mitigation metrics. [IETF routing threat terminology (RFC 7416)](https://www.rfc-editor.org/rfc/rfc7416.html)
 
 ## What the thesis recorded
 
@@ -68,11 +75,13 @@ Table 8.2 reports packet delivery for **eight simulated Tmote Sky motes**, **30-
 
 The table shows why topology needs to be part of the experiment design. Packet delivery differed across the three arrangements before drawing any conclusion about a security control. Table 8.1 also records an anomalous convergence result. The thesis identifies clock synchronization and controller startup as possible contributors. The recovered source and measurement files include differing configurations that still need to be matched to individual runs. The values here describe the archived simulation and have not been independently reproduced. Detection accuracy, false isolation and deployment performance remain separate questions.
 
-## What I would test next
+## Research direction: machine learning for routing defence
 
-1. **Recover one reference experiment.** Match a controller revision, mote firmware, Cooja scenario, run identifier and measurement record. Record the versions and declare the units before comparing results.
-2. **Measure benign network behaviour first.** Use a common clock and independent seeds to compare delivery, delay and control traffic across topology and load changes. Publish per-run summaries with uncertainty.
-3. **Evaluate the defensive decisions separately.** On approved synthetic test material, measure how often a legitimate network change leads to an incorrect isolation decision, how long decisions take, and how much control traffic they cost.
+In February 2023 I proposed energy-efficient IoT security countermeasures and a follow-on FARIDA plan. The proposals explored combining machine learning with SDN and studying the approach in RPL and 6LoWPAN environments. This is a proposed extension of the MSc work.
+
+1. **Recover one reference experiment.** Tie a controller revision, firmware, Cooja scenario and measurement record to the same run. Establish a reusable baseline for delivery, delay and control overhead.
+2. **Compare a model with the original rules.** In an offline simulation study, try a simple, interpretable model that flags observations for human review. Separate whole runs and topologies between training and evaluation to avoid reporting results on near-duplicates.
+3. **Test the cost of errors.** Include legitimate changes in node availability, connectivity and load. Report false alerts, triage delay and resource cost. Measure detection only with independently labelled examples and keep response decisions under human review.
 
 ## Thesis and source notes
 
