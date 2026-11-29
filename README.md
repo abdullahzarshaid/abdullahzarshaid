@@ -11,14 +11,28 @@ My personal site is [abdullahzarshaid.com](https://www.abdullahzarshaid.com/). T
 
 **[Run the Security Self-Assessment](https://abdullahzarshaid.github.io/security-assessment-tools/)** · **[Try PostureKit](https://abdullahzarshaid.github.io/posturekit/)** · **[Try EvidenceGate](https://abdullahzarshaid.github.io/evidencegate/)** · **[Read the handbook](https://abdullahzarshaid.github.io/network-security-assessment-handbook/)** · **[Open the GRC Documentation Kit](https://abdullahzarshaid.github.io/grc-documentation-kit/)**
 
-**Earlier release notes (26 October 2026):** the new [Security and Compliance Self-Assessment](https://abdullahzarshaid.github.io/security-assessment-tools/) is live, fifteen in-browser readiness assessments (NIST CSF 2.0, ISO 27001, SOC 2, cloud and identity, AI security, incident response, GDPR, vendor risk, recovery, secure delivery and more) plus five hands-on security tools, where every gap links straight to a remediation template. It pairs with the [GRC Documentation Kit](https://github.com/abdullahzarshaid/grc-documentation-kit), 122 original documents and 56 Excel registers for ISO/IEC 27001, ISO/IEC 27701, SOC 2, GDPR, HIPAA and AI governance, with a crosswalk between them and a searchable [online site](https://abdullahzarshaid.github.io/grc-documentation-kit/kit.html). PostureKit [0.6](https://github.com/abdullahzarshaid/posturekit/releases/latest), EvidenceGate [1.0.0](https://github.com/abdullahzarshaid/evidencegate/releases/latest), the handbook's [October 2026 edition](https://github.com/abdullahzarshaid/network-security-assessment-handbook/releases/latest) and the GRC trackers [1.0.1](https://github.com/abdullahzarshaid/grc-excel-templates/releases/latest) are tagged releases. Next: a Web and API penetration testing manual, lab targets only, written from the basics up.
-
 <p>
   <a href="https://www.linkedin.com/in/abdullahbinzarshaid/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="Connect on LinkedIn"></a>
   <a href="https://www.abdullahzarshaid.com/"><img src="https://img.shields.io/badge/Website-abdullahzarshaid.com-2E8BFF?style=flat-square" alt="Personal website"></a>
   <a href="https://orcid.org/0009-0000-8354-5177"><img src="https://img.shields.io/badge/ORCID-Research-A6CE39?style=flat-square&amp;logo=orcid&amp;logoColor=white" alt="View ORCID research profile"></a>
   <a href="mailto:abdullahbinzarshaid@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Abdullah"></a>
 </p>
+
+## Research & contributions
+
+**Acknowledged contribution to CWE-1464**
+
+My proposal, *Improper Enforcement of Explicit Session Termination*, inspired and contributed to **[CWE-1464: Improper Session Invalidation](https://cwe.mitre.org/data/definitions/1464.html)**. The official CWE content history acknowledges my contribution. CWE Version 5.0 was published on 28 October 2026; the CWE Team confirmed inclusion in the [original submission discussion](https://github.com/CWE-CAPEC/CWE-Content-Development-Repository/issues/224) on 23 November 2026. Submission reference: **ES2609-7b54439f**.
+
+**Accepted journal manuscript**
+
+*Lifecycle Conditions in CWE-613 Disclosures: A Reproducible, Evidence-Linked Characterisation* was accepted by **Information** on **24 November 2026**. Authors, in credited order: Abdullah Bin Zarshaid; Shahbaz Akhtar Siddiqui; Ayesha Khaliq; Ghufran Ahmed; Fasee Ullah; Shahid Kamal.
+
+This research examines how session-lifecycle conditions are described in vulnerability disclosures and connects those interpretations to reproducible follow-up testing. Acceptance is distinct from final journal publication. [Research summary and current details](https://www.abdullahzarshaid.com/research/#lifecycle).
+
+**FARIDA · MSc research in IoT routing security**
+
+My 2019 FAST-NUCES thesis used a Java controller and Contiki/Cooja to study low-power, software-defined IoT networks. The case study explains the prototype, the packet-delivery results across three simulated topologies, and the measurement limits. [Read the FARIDA case study](research/farida.md).
 
 ## Choose your starting point
 
@@ -53,18 +67,6 @@ These are self-directed, unpaid personal contributions. They do not imply a form
 [SessTrace](https://github.com/abdullahzarshaid/sesstrace) provides evidence-first replay checks for withdrawal of session authority. It includes a synthetic laboratory, replay driver, evaluator and audit workflow. Use only in an authorized laboratory or explicitly permitted scope and read the repository's limitations. [Open the tool project page](https://abdullahzarshaid.github.io/sesstrace/).
 
 This entry describes the released tool. The related manuscript was accepted by Information on 24 November 2026; journal publication is a separate milestone.
-
-## Research & contributions
-
-**Acknowledged contribution to CWE-1464**
-
-My proposal, *Improper Enforcement of Explicit Session Termination*, inspired and contributed to **[CWE-1464: Improper Session Invalidation](https://cwe.mitre.org/data/definitions/1464.html)**. The official CWE content history acknowledges my contribution. CWE Version 5.0 was published on 28 October 2026; the CWE Team confirmed inclusion in the [original submission discussion](https://github.com/CWE-CAPEC/CWE-Content-Development-Repository/issues/224) on 23 November 2026. Submission reference: **ES2609-7b54439f**.
-
-**Accepted journal manuscript**
-
-*Lifecycle Conditions in CWE-613 Disclosures: A Reproducible, Evidence-Linked Characterisation* was accepted by **Information** on **24 November 2026**. Authors, in credited order: Abdullah Bin Zarshaid; Shahbaz Akhtar Siddiqui; Ayesha Khaliq; Ghufran Ahmed; Fasee Ullah; Shahid Kamal.
-
-This research examines how session-lifecycle conditions are described in vulnerability disclosures and connects those interpretations to reproducible follow-up testing. Acceptance is distinct from final journal publication. [Research summary and current details](https://www.abdullahzarshaid.com/research/#lifecycle).
 
 ## Tools & technology
 
@@ -117,9 +119,7 @@ Also in the assessment workflow: **[Greenbone / OpenVAS](https://www.greenbone.n
 - **Govern & improve:** Information-security governance; risk assessment; control mapping; evidence quality and remediation tracking.
 - **Teach & research:** Corporate training; practical labs; assessment methodology; reproducible security research.
 
-Teaching materials retain contributor credit; research identifies its coauthors and publication status
-in the project repository. My earlier master's work on SDN-enabled IoT security is being revisited;
-it is not presented here as a new released tool or a published result.
+Teaching materials retain contributor credit. Research entries identify their coauthors, publication status and evidence limits.
 
 ## Useful community resources
 
