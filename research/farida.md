@@ -2,6 +2,8 @@
 
 **Abdullah Bin Zarshaid · MSc thesis project · FAST-NUCES, Karachi · 2019**
 
+**FARIDA** stands for **Fast Accurate Robust Intrusion Detection Application**, the name given to the prototype in the thesis.
+
 In a low-power IoT network, each sensor sees only part of the network. In my MSc thesis, I explored whether a software-defined controller could combine those observations, support routing decisions, and share a response without moving all of the analysis onto the sensors. The result was FARIDA, a research prototype built on an SDN-WISE-derived stack.
 
 ## What I built and evaluated
