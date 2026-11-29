@@ -9,6 +9,8 @@ I work as a cybersecurity manager, combining hands-on security assessment with i
 
 My personal site is [abdullahzarshaid.com](https://www.abdullahzarshaid.com/). This GitHub account holds my own tools, research and teaching material.
 
+**[Research and contributions](#research--contributions)** · **[Security tools and resources](#choose-your-starting-point)** · **[Voluntary community work](#voluntary-community-contributions)**
+
 **[Run the Security Self-Assessment](https://abdullahzarshaid.github.io/security-assessment-tools/)** · **[Try PostureKit](https://abdullahzarshaid.github.io/posturekit/)** · **[Try EvidenceGate](https://abdullahzarshaid.github.io/evidencegate/)** · **[Read the handbook](https://abdullahzarshaid.github.io/network-security-assessment-handbook/)** · **[Open the GRC Documentation Kit](https://abdullahzarshaid.github.io/grc-documentation-kit/)**
 
 <p>
@@ -32,7 +34,7 @@ This research examines how session-lifecycle conditions are described in vulnera
 
 **FARIDA · MSc research in IoT routing security**
 
-I developed FARIDA for my 2019 FAST-NUCES research on routing security in low-power IoT networks and earned an **A in MS Thesis II**. The case study shows the original network layouts, the Java and Contiki evidence, which routing threats the thesis covered, and how the work led to a machine-learning research proposal. [Read the FARIDA case study](research/farida.md)
+I built FARIDA for my MSc research at FAST-NUCES and earned an **A in MS Thesis II**. The case study follows traffic through my original low-power IoT topologies, explains how the Java controller detected routing exceptions and how Contiki nodes applied its decisions, and shows what my Cooja measurements established. [Read the FARIDA case study](research/farida.md)
 
 ## Choose your starting point
 

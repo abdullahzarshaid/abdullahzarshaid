@@ -1,6 +1,6 @@
 # FARIDA: Controller-assisted security for low-power IoT routing
 
-**Abdullah Bin Zarshaid · MSc thesis project · FAST-NUCES, Karachi · 2019**
+**Abdullah Bin Zarshaid · MSc thesis project · FAST-NUCES, Karachi**
 
 **FARIDA** stands for **Fast Accurate Robust Intrusion Detection Application**, the name given to the prototype in the thesis.
 
@@ -8,7 +8,7 @@ In a low-power IoT network, each sensor sees only part of the network. In my MSc
 
 ## Original thesis topologies
 
-I earned an **A in MS Thesis II (CS592)** in Spring 2019. These diagrams are the original scenario figures embedded in the final thesis. They show how the controller, sink and sensor motes were arranged for comparison. The placements in individual Cooja simulations could differ from the drawings.
+I earned an **A in MS Thesis II (CS592)** at FAST-NUCES, Karachi. These diagrams are the original scenario figures embedded in the final thesis. They show how the controller, sink and sensor motes were arranged for comparison. The placements in individual Cooja simulations could differ from the drawings.
 
 ![Original single-hop mesh scenario diagram from the thesis](topologies/farida-topology-7-2.png)
 
@@ -42,6 +42,18 @@ flowchart LR
 
 Conceptual view adapted from the thesis. SDN-WISE, Contiki and Cooja are upstream projects. FARIDA was the thesis prototype on top of that foundation. [SDN-WISE original research](https://www.iris.unict.it/handle/20.500.11769/73380) · [Contiki and Cooja](https://github.com/contiki-os/contiki/wiki/An-Introduction-to-COOJA)
 
+## How a low-power IoT network routes traffic
+
+A wireless sensor node, or mote, can pass a packet to a neighbour within radio range. A relay takes over if the sink is out of reach. The packet travels one hop at a time, and the sink connects the wireless simulation to the Java controller. A change in a single link can interrupt several traffic paths, which is why I compared delivery, delay and control traffic across single-hop and multi-hop layouts.
+
+I studied **RPL** as a point of comparison for my SD-IoT routing design. RPL groups IPv6 routes around a root in a low-power and lossy network. A node's Rank describes its relative position in that graph. Traffic towards the root passes through parents of successively lower Rank. The archived FARIDA implementation used SDN-WISE packet types on Contiki Rime and gave the controller a network-wide view for route selection. [IETF RPL specification](https://www.rfc-editor.org/rfc/rfc6550.html) · [SDN-WISE project](https://sdnwiselab.github.io/)
+
+## Intrusion detection and prevention design
+
+- **Detection at the controller.** Use reports from motes to compare recent routing observations with a reference view. A change merits investigation because ordinary link variation and node movement can alter the topology too.
+- **Prevention in the network.** Study how Contiki motes apply a controller decision to isolate a suspect node. A mistaken isolation can interrupt traffic from otherwise healthy nodes when they depend on that relay.
+- **Evaluation.** The thesis measured network performance across three topologies. Independent scenario labels would let a follow-on study measure false alerts, incorrect isolation, time to enforcement and packet delivery after response.
+
 ## What survives in the code archive
 
 | Research artifact | Evidence in the archive |
@@ -54,7 +66,7 @@ Conceptual view adapted from the thesis. SDN-WISE, Contiki and Cooja are upstrea
 
 ## Routing threats I studied
 
-| Topic | Evidence in the 2019 thesis |
+| Topic | Evidence in the MSc thesis |
 | --- | --- |
 | Sinkhole defence | Chapter 6 describes the controller-side defence and coordinated response in the simulated network, printed pp. 64 to 70. |
 | HELLO flood | Section 6.8 documents a simulation scenario for signalling and neighbour-discovery risk, printed p. 69. |
@@ -77,7 +89,7 @@ The table shows why topology needs to be part of the experiment design. Packet d
 
 ## Research direction: machine learning for routing defence
 
-In February 2023 I proposed energy-efficient IoT security countermeasures and a follow-on FARIDA plan. The proposals explored combining machine learning with SDN and studying the approach in RPL and 6LoWPAN environments. This is a proposed extension of the MSc work.
+My follow-on research proposal explored energy-efficient IoT security using machine learning alongside software-defined networking. I proposed a separate evaluation in environments using RPL and 6LoWPAN. This direction grew out of the FARIDA prototype.
 
 1. **Recover one reference experiment.** Tie a controller revision, firmware, Cooja scenario and measurement record to the same run. Establish a reusable baseline for delivery, delay and control overhead.
 2. **Compare a model with the original rules.** In an offline simulation study, try a simple, interpretable model that flags observations for human review. Separate whole runs and topologies between training and evaluation to avoid reporting results on near-duplicates.
@@ -85,6 +97,6 @@ In February 2023 I proposed energy-efficient IoT security countermeasures and a 
 
 ## Thesis and source notes
 
-Abdullah Bin Zarshaid. *Secure Centralized SD-IoT Routing in IoT Based Network*. MSc thesis, FAST-NUCES, Karachi, 2019. Based on the archived 26 November 2019 submission copy. See Chapter 6 for the FARIDA design, Chapter 7 Figures 7.2 to 7.4 for the scenario layouts, and Chapter 8 Tables 8.1 and 8.2 for convergence and packet delivery (printed pages 89 and 90).
+Abdullah Bin Zarshaid. *Secure Centralized SD-IoT Routing in IoT Based Network*. MSc thesis, FAST-NUCES, Karachi. Based on the archived final submission. See Chapter 6 for the FARIDA design, Chapter 7 Figures 7.2 to 7.4 for the scenario layouts, and Chapter 8 Tables 8.1 and 8.2 for convergence and packet delivery (printed pages 89 and 90).
 
 [FARIDA on my personal website](https://www.abdullahzarshaid.com/work/farida/) · [Personal research portfolio](https://www.abdullahzarshaid.com/research/)
