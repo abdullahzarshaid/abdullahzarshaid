@@ -6,6 +6,27 @@
 
 In a low-power IoT network, each sensor sees only part of the network. In my MSc thesis, I explored whether a software-defined controller could combine those observations, support routing decisions, and share a response without moving all of the analysis onto the sensors. The result was FARIDA, a research prototype built on an SDN-WISE-derived stack.
 
+## Original thesis topologies
+
+I earned an **A in MS Thesis II (CS592)** in Spring 2019. These diagrams are the original scenario figures embedded in the final thesis. They show how the controller, sink and sensor motes were arranged for comparison. The placements in individual Cooja simulations could differ from the drawings.
+
+![Original single-hop mesh scenario diagram from the thesis](topologies/farida-topology-7-2.png)
+
+**Figure 7.2 · Single-hop mesh, printed page 81.** The sink connects the Java controller to the wireless motes. In this design, each sensor mote can reach the sink directly.
+
+<details>
+<summary>Figures 7.3 and 7.4 · Original multi-hop layouts</summary>
+
+![Original multi-hop topology 1 scenario diagram from the thesis](topologies/farida-topology-7-3.jpg)
+
+**Figure 7.3 · Multi-hop topology 1, printed page 82.** The arrangement includes sensor motes that relay traffic towards the sink.
+
+![Original multi-hop topology 2 scenario diagram from the thesis](topologies/farida-topology-7-4.jpg)
+
+**Figure 7.4 · Multi-hop topology 2, printed page 83.** A second arrangement for studying how relay paths affect routing performance.
+
+</details>
+
 ## What I built and evaluated
 
 - **A controller-side research prototype.** The Java controller maintained a network view using reports from Contiki motes. FARIDA compared recent observations with a reference view and used that comparison to inform a controller-level response.
@@ -20,6 +41,20 @@ flowchart LR
 ```
 
 Conceptual view adapted from the thesis. SDN-WISE, Contiki and Cooja are upstream projects. FARIDA was the thesis prototype on top of that foundation. [SDN-WISE original research](https://www.iris.unict.it/handle/20.500.11769/73380) · [Contiki and Cooja](https://github.com/contiki-os/contiki/wiki/An-Introduction-to-COOJA)
+
+## What survives in the code archive
+
+| Research artifact | Evidence in the archive |
+| --- | --- |
+| Java controller and graph | `Controller.java` and `NetworkGraph.java` are byte-identical between the July implementation archive and the performance snapshot. The upstream integration already contains the Cooja bridge, topology graph and basic path selection. FARIDA explored comparing reference and current observations and coordinating a response from the controller. |
+| Contiki node project | The node build uses Contiki's Rime stack and SDN-WISE packet types. The thesis compares the routing concepts with RPL. The archived prototype itself follows the SDN-WISE-derived implementation. |
+| Experiment tooling | Cooja scenario files, versions of the Java measurement tool (`ScriptSDNWISE.java`) and a workbook covering convergence, packet loss, control overhead, rule installation and delay survive. Differences between snapshots mean the exact source and settings for each thesis result still need reconciling. |
+
+[Upstream SDN-WISE controller integration](https://github.com/hieunq95/sdn-wise-trickle/tree/master/contiki/tools/sdnwise-controller)
+
+## What I learned about IoT routing security
+
+I studied sinkhole and HELLO-flood scenarios as routing and neighbour-discovery risks. I learned to trace a route decision back to node observations, compare packet delivery across topologies, and investigate when variation came from the network or the measurement. For a defensive system, the hard part is deciding whether a legitimate change in connectivity could explain an unusual observation before isolating a node.
 
 ## What the thesis recorded
 
@@ -41,6 +76,6 @@ The table shows why topology needs to be part of the experiment design. Packet d
 
 ## Thesis and source notes
 
-Abdullah Bin Zarshaid. *Secure Centralized SD-IoT Routing in IoT Based Network*. MSc thesis, FAST-NUCES, Karachi, 2019. Based on the archived 26 November 2019 submission copy. See Chapter 6 for the FARIDA design, Chapter 7 for the simulation methods, and Chapter 8 Tables 8.1 and 8.2 for convergence and packet delivery (printed pages 89 and 90).
+Abdullah Bin Zarshaid. *Secure Centralized SD-IoT Routing in IoT Based Network*. MSc thesis, FAST-NUCES, Karachi, 2019. Based on the archived 26 November 2019 submission copy. See Chapter 6 for the FARIDA design, Chapter 7 Figures 7.2 to 7.4 for the scenario layouts, and Chapter 8 Tables 8.1 and 8.2 for convergence and packet delivery (printed pages 89 and 90).
 
-[Personal research portfolio](https://www.abdullahzarshaid.com/research/)
+[FARIDA on my personal website](https://www.abdullahzarshaid.com/work/farida/) · [Personal research portfolio](https://www.abdullahzarshaid.com/research/)
