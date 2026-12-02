@@ -2,7 +2,7 @@
 
 # Abdullah Bin Zarshaid
 
-**Cybersecurity Manager and Security Researcher**
+**Security Researcher & Cybersecurity Manager**
 
 I lead work in application and API security, cloud and identity, network assessment, and GRC. I share research, tools and training that show how I document scope, test controls and review evidence.
 
