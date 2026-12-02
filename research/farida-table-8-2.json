@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "source": {
+    "author": "Abdullah Bin Zarshaid",
+    "title": "Secure Centralized SD-IoT Routing in IoT Based Network",
+    "kind": "Archived MSc thesis",
+    "table": "8.2",
+    "caption": "Data related to Packet Delivery Ratio",
+    "printed_page": 90
+  },
+  "settings_as_reported": {
+    "motes": 8,
+    "simulation_time": "30mins",
+    "interference_range": 150,
+    "transmitting_range": 50,
+    "transmission_success_percent": 100,
+    "reception_success_percent": 100
+  },
+  "observations": [
+    {"experiment": 1, "single_hop_mesh": 99.52, "multi_hop_1": 70.95, "multi_hop_2": 80.95},
+    {"experiment": 2, "single_hop_mesh": 99.52, "multi_hop_1": 68.09, "multi_hop_2": 73.8},
+    {"experiment": 3, "single_hop_mesh": 98.09, "multi_hop_1": 71.42, "multi_hop_2": 82.38},
+    {"experiment": 4, "single_hop_mesh": 99.04, "multi_hop_1": 71.9, "multi_hop_2": 79.52},
+    {"experiment": 5, "single_hop_mesh": 99.52, "multi_hop_1": 72.38, "multi_hop_2": 75.71},
+    {"experiment": 6, "single_hop_mesh": 99.04, "multi_hop_1": 73.33, "multi_hop_2": 82.38},
+    {"experiment": 7, "single_hop_mesh": 98.57, "multi_hop_1": 74.76, "multi_hop_2": 81.57},
+    {"experiment": 8, "single_hop_mesh": 99.04, "multi_hop_1": 74.76, "multi_hop_2": 81.9},
+    {"experiment": 9, "single_hop_mesh": 100, "multi_hop_1": 76.19, "multi_hop_2": 80.95},
+    {"experiment": 10, "single_hop_mesh": 97.61, "multi_hop_1": 77.14, "multi_hop_2": 77.61}
+  ]
+}
