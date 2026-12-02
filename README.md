@@ -1,137 +1,108 @@
-![Abdullah Bin Zarshaid: cybersecurity and information security, research, open-source tools and community learning](assets/header.png)
+![Abdullah Bin Zarshaid — cybersecurity, security research, open-source tools and community learning](assets/header.png)
 
 # Abdullah Bin Zarshaid
 
-### Cybersecurity Manager & Security Researcher
-**Information Security · GRC · Security Assessment · Corporate Training**
+**Cybersecurity Manager and Security Researcher**
 
-I work as a cybersecurity manager, combining hands-on security assessment with information-security governance, risk and compliance. My work spans web and API security, network security, practical tooling, research and teaching. This portfolio brings together tools I build, coauthored research and learning resources.
+I lead work in application and API security, cloud and identity, network assessment, and GRC. I share research, tools and training that show how I document scope, test controls and review evidence.
 
-My personal site is [abdullahzarshaid.com](https://www.abdullahzarshaid.com/). This GitHub account holds my own tools, research and teaching material.
+[Security practice](#security-practice) · [Research portfolio](research/README.md) · [Training and community](#training-and-community) · [Personal website](https://www.abdullahzarshaid.com/)
 
-**[Research and contributions](#research--contributions)** · **[Security tools and resources](#choose-your-starting-point)** · **[Voluntary community work](#voluntary-community-contributions)**
+## Featured work
 
-**[Run the Security Self-Assessment](https://abdullahzarshaid.github.io/security-assessment-tools/)** · **[Try PostureKit](https://abdullahzarshaid.github.io/posturekit/)** · **[Try EvidenceGate](https://abdullahzarshaid.github.io/evidencegate/)** · **[Read the handbook](https://abdullahzarshaid.github.io/network-security-assessment-handbook/)** · **[Open the GRC Documentation Kit](https://abdullahzarshaid.github.io/grc-documentation-kit/)**
+- **MITRE CWE-1464.** MITRE credits my proposal on explicit session termination as a contribution to *Improper Session Invalidation*. [Official acknowledgment](https://cwe.mitre.org/data/definitions/1464.html) · [Original submission](https://github.com/CWE-CAPEC/CWE-Content-Development-Repository/issues/224)
+- **FARIDA.** I built and evaluated a controller-assisted security prototype for low-power IoT routing. Explore the original topology diagrams, the design and the packet-delivery results. [Case study and evidence](research/farida.md)
+- **PostureKit.** A Python and PowerShell toolkit for Windows, Active Directory and wireless posture assessment. Sample records show what the checks verify and where an analyst needs more evidence. [Repository](https://github.com/abdullahzarshaid/posturekit) · [Examples](https://github.com/abdullahzarshaid/posturekit/tree/main/examples)
 
-<p>
-  <a href="https://www.linkedin.com/in/abdullahbinzarshaid/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="Connect on LinkedIn"></a>
-  <a href="https://www.abdullahzarshaid.com/"><img src="https://img.shields.io/badge/Website-abdullahzarshaid.com-2E8BFF?style=flat-square" alt="Personal website"></a>
-  <a href="https://orcid.org/0009-0000-8354-5177"><img src="https://img.shields.io/badge/ORCID-Research-A6CE39?style=flat-square&amp;logo=orcid&amp;logoColor=white" alt="View ORCID research profile"></a>
-  <a href="mailto:abdullahbinzarshaid@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Abdullah"></a>
-</p>
+## Security practice
 
-## Research & contributions
+### Application and API security
 
-**Acknowledged contribution to CWE-1464**
+- **Application security report review.** Three fictional findings show how I check scope, evidence, severity and remediation before release. [Review the case study](https://www.abdullahzarshaid.com/work/security-report-review/)
+- **Threat Model Studio.** Map components and trust boundaries, assign validation work and export an editable model or review report. [Open the studio](https://www.abdullahzarshaid.com/tools/threat-model/)
+- **Assessment Planner.** Define an assessment’s authorized scope and plan what evidence to collect. [Open the planner](https://www.abdullahzarshaid.com/planner/)
+- **Authorization Test Planner.** Turn expected access decisions into a structured review plan. [Open the planner](https://www.abdullahzarshaid.com/tools/access-plan/)
+- **Object Authorization Lab.** Compare expected access decisions against fictional records. [Open the lab](https://www.abdullahzarshaid.com/tools/access/)
+- **JWT Inspector.** Read the structure of a sample token in the browser. [Open the inspector](https://www.abdullahzarshaid.com/tools/jwt/)
+- **HTTP Header Inspector.** Review pasted headers and see what each one can indicate. [Open the inspector](https://www.abdullahzarshaid.com/tools/headers/)
 
-My proposal, *Improper Enforcement of Explicit Session Termination*, inspired and contributed to **[CWE-1464: Improper Session Invalidation](https://cwe.mitre.org/data/definitions/1464.html)**. The official CWE content history acknowledges my contribution. CWE Version 5.0 was published on 28 October 2026; the CWE Team confirmed inclusion in the [original submission discussion](https://github.com/CWE-CAPEC/CWE-Content-Development-Repository/issues/224) on 23 November 2026. Submission reference: **ES2609-7b54439f**.
+### Cloud, identity and networks
 
-**Published journal article**
+- **Cloud and Identity Readiness.** Review control evidence for cloud access, logging and operational response. [Open the assessment](https://www.abdullahzarshaid.com/assessments/cloud/)
+- **Privileged Access Readiness.** Identify evidence gaps in privileged account governance. [Open the assessment](https://www.abdullahzarshaid.com/assessments/identity/)
+- **Network Security Assessment Handbook.** Plan an assessment, connect observations to protocol behavior and document the limits of a finding. [Read the handbook](https://abdullahzarshaid.github.io/network-security-assessment-handbook/handbook.html) · [Source and examples](https://github.com/abdullahzarshaid/network-security-assessment-handbook)
+- **IPv4 Subnet Planner.** Calculate address ranges and available hosts for a CIDR block. [Open the calculator](https://www.abdullahzarshaid.com/tools/subnet/)
 
-*Lifecycle Conditions in CWE-613 Disclosures: A Reproducible, Evidence-Linked Characterisation* was published in **Information** 2026, 17(12), 1233, on **1 December 2026**: [doi.org/10.3390/info17121233](https://doi.org/10.3390/info17121233). Authors, in credited order: Abdullah Bin Zarshaid; Shahbaz Akhtar Siddiqui; Ayesha Khaliq; Ghufran Ahmed; Fasee Ullah; Shahid Kamal.
+### GRC, remediation and evidence
 
-This research examines how session-lifecycle conditions are described in vulnerability disclosures and connects those interpretations to reproducible follow-up testing. The article is open access. [Research summary and current details](https://www.abdullahzarshaid.com/research/#lifecycle).
+- **EvidenceGate.** A local verifier for evidence integrity, capture structure, scope and CVSS inputs. [Repository](https://github.com/abdullahzarshaid/evidencegate) · [Example packages](https://github.com/abdullahzarshaid/evidencegate/tree/main/examples)
+- **SHA-256 Workbench.** Calculate a fingerprint so a reviewer can compare the exact evidence version. [Open the workbench](https://www.abdullahzarshaid.com/tools/hash/)
+- **Evidence Sufficiency Lab.** Decide which fictional evidence supports a control claim and what still needs review. [Open the lab](https://www.abdullahzarshaid.com/evidence-lab/)
+- **Vendor assurance case study.** Weigh fictional supplier evidence, record a decision and identify claims that need verification. [Read the case](https://www.abdullahzarshaid.com/work/vendor-assurance/)
+- **Security and Compliance Self-Assessment.** Fifteen free readiness assessments and five browser tools covering areas such as NIST CSF, ISO 27001, SOC 2, cloud and incident response. [Repository](https://github.com/abdullahzarshaid/security-assessment-tools) · [Open the assessments](https://abdullahzarshaid.github.io/security-assessment-tools/)
+- **Risk Prioritization Canvas.** Record a risk decision, its rationale and the action owner. [Open the canvas](https://www.abdullahzarshaid.com/tools/risk/)
+- **Security Roadmap.** Translate assessment gaps into target outcomes, owners and evidence needs. [Open the roadmap](https://www.abdullahzarshaid.com/roadmap/)
+- **Saved Review Workbench.** Compare device-local assessment snapshots and track follow-up work. [Open the workbench](https://www.abdullahzarshaid.com/workspace/)
 
-**FARIDA · MSc research in IoT routing security**
+## Research and contributions
 
-I built FARIDA for my MSc research at FAST-NUCES and earned an **A in MS Thesis II**. The case study follows traffic through my original low-power IoT topologies, explains how the Java controller detected routing exceptions and how Contiki nodes applied its decisions, and shows what my Cooja measurements established. [Read the FARIDA case study](research/farida.md)
+- **Published session security research.** I am the first author of *Lifecycle Conditions in CWE-613 Disclosures: A Reproducible, Evidence-Linked Characterisation* in *Information*. The study links analysis of 609 NVD records to reproducible test selection. [Published paper and DOI](https://doi.org/10.3390/info17121233)
+- **SessTrace.** Open-source research software for reviewing session invalidation in controlled environments. The paper documents v3.1.1. GitHub lists v3.2.0 as the maintained release. [Study version v3.1.1](https://github.com/abdullahzarshaid/sesstrace/releases/tag/v3.1.1) · [Maintained release v3.2.0](https://github.com/abdullahzarshaid/sesstrace/releases/tag/v3.2.0)
+- **FARIDA methods.** The study used a Java controller and Contiki nodes in Cooja. The case study shows the original topologies and includes data and a calculator for the packet-delivery means. [Topology and methods](research/farida.md) · [Recalculate the thesis results](research/farida.md#reproduce-the-table-summary)
 
-## Choose your starting point
+[Research portfolio and artifacts](research/README.md)
 
-**Use a tool:** [PostureKit demo](https://github.com/abdullahzarshaid/posturekit/tree/main/examples) · [EvidenceGate demo](https://github.com/abdullahzarshaid/evidencegate/tree/main/examples)
+## Training and community
 
-**Learn the workflow:** [From Scope to Security Evidence](https://github.com/abdullahzarshaid/ethical-hacking-labs/tree/main/series)
+### Corporate training
 
-**Run security work in spreadsheets:** [six GRC trackers, pick one online](https://abdullahzarshaid.github.io/grc-excel-templates/)
+- **Corporate Training Studio.** Scenario-led training on evidence review, incident decisions and recovery. [Explore the training](https://www.abdullahzarshaid.com/corporate-training/)
+- **Incident Tabletop Facilitator.** Record decisions, owners and actions in a fictional incident. [Open the exercise](https://www.abdullahzarshaid.com/training/tabletop/)
+- **Cybersecurity Boardroom Simulator.** Allocate a fictional budget and explain the risks that remain. [Open the simulator](https://www.abdullahzarshaid.com/boardroom/)
 
-- **[PostureKit](https://github.com/abdullahzarshaid/posturekit)**: Windows, directory and wireless configuration assessment: evidence collection, rule-based analysis and scanner imports. [Project page](https://abdullahzarshaid.github.io/posturekit/).
-- **[EvidenceGate](https://github.com/abdullahzarshaid/evidencegate)**: local integrity, HTTP capture-structure, CVSS and scope checks for security assessments. [Project page](https://abdullahzarshaid.github.io/evidencegate/).
-- **[Security and Compliance Self-Assessment](https://github.com/abdullahzarshaid/security-assessment-tools)**: fifteen free, in-browser readiness assessments (NIST CSF 2.0, ISO 27001, SOC 2, cloud, AI, incident response, GDPR, vendor risk and more) on an honest five-point evidence scale, plus five security tools (subnet calculator, JWT inspector, header analyzer, access-control demo, risk matrix). Answers never leave your browser, and every gap links to a remediation template. [Run it online](https://abdullahzarshaid.github.io/security-assessment-tools/).
-- **[GRC Documentation Kit](https://github.com/abdullahzarshaid/grc-documentation-kit)**: 122 original policies, procedures, registers and playbooks for ISO/IEC 27001, ISO/IEC 27701, SOC 2, GDPR, HIPAA and AI governance, in Markdown, Word and Excel, with a crosswalk between the frameworks. [Read online](https://abdullahzarshaid.github.io/grc-documentation-kit/kit.html).
-- **[GRC Excel Starter Templates](https://github.com/abdullahzarshaid/grc-excel-templates)**: six original MIT-licensed blank trackers for risk, evidence, remediation, vendors, policies and assessment scope. Not complete framework checklists or certification tools. [Browse online](https://abdullahzarshaid.github.io/grc-excel-templates/).
-- **[Network Security Assessment Handbook](https://github.com/abdullahzarshaid/network-security-assessment-handbook)**: methodology, worked scenarios and protocol reference. [Read online](https://abdullahzarshaid.github.io/network-security-assessment-handbook/handbook.html).
-- **[Ethical Hacking Labs](https://github.com/abdullahzarshaid/ethical-hacking-labs)**: 19 topic guides for isolated practice, with credited student examples.
+### Voluntary community work
 
-## Voluntary community contributions
+I share free reference materials and tools as independent community work. The examples credit their contributors. Teams can adapt the templates to their own scope and requirements.
 
-I voluntarily build and share free tools, original GRC working resources and practical learning material as independent community contributions. Explore a category, inspect the source and adapt it to the actual task.
+- **GRC Documentation Kit.** Policies, procedures, registers and playbooks, with mappings across several governance frameworks. [Repository](https://github.com/abdullahzarshaid/grc-documentation-kit) · [Read online](https://abdullahzarshaid.github.io/grc-documentation-kit/kit.html)
+- **GRC Excel Starter Templates.** Six blank trackers for risk, evidence, remediation, suppliers, policies and assessment scope. [Browse the templates](https://github.com/abdullahzarshaid/grc-excel-templates)
+- **Ethical Hacking Labs.** Learning guides for isolated environments, with credited student examples. [Browse the guides](https://github.com/abdullahzarshaid/ethical-hacking-labs)
+- **Cyber Decision Arcade.** Practise security decisions in short fictional scenarios and review the outcomes. [Open the arcade](https://www.abdullahzarshaid.com/arcade/)
+- **Security Learning Compass.** Build a reading and practice route around a role and a time budget. [Choose a route](https://www.abdullahzarshaid.com/compass/)
+- **Security Resource Library.** Adapt downloadable working documents for assessment, risk, evidence and incident preparation. [Browse the resources](https://www.abdullahzarshaid.com/resources/)
 
-- **Readiness and browser tools:** [Security and Compliance Self-Assessment](https://github.com/abdullahzarshaid/security-assessment-tools), with stated learning and readiness limits.
-- **GRC working resources:** [GRC Documentation Kit](https://github.com/abdullahzarshaid/grc-documentation-kit) and [GRC Excel Starter Templates](https://github.com/abdullahzarshaid/grc-excel-templates). Templates require adaptation and do not establish compliance or certification.
-- **Assessment and evidence tooling:** [PostureKit](https://github.com/abdullahzarshaid/posturekit) and [EvidenceGate](https://github.com/abdullahzarshaid/evidencegate), with inspectable workflows and project documentation.
-- **Reproducible research tooling:** [SessTrace](https://github.com/abdullahzarshaid/sesstrace), for explicitly authorized session-authority replay checks. The related article is published in Information (2026, 17(12), 1233).
-- **Learning and methodology:** [Ethical Hacking Labs](https://github.com/abdullahzarshaid/ethical-hacking-labs) and [Network Security Assessment Handbook](https://github.com/abdullahzarshaid/network-security-assessment-handbook), retaining contributor credits.
+[Community resources](https://www.abdullahzarshaid.com/community/) · [Security Lab](https://www.abdullahzarshaid.com/lab/) · [Project atlas](https://www.abdullahzarshaid.com/portfolio-evidence/)
 
-These are self-directed, unpaid personal contributions. They do not imply a formal volunteer appointment, accreditation or endorsement. Use tools only within an explicitly authorized scope and read each project's limitations.
+## Windows toolkit
 
-## SessTrace tool
+These projects are local demonstrations. Public repositories and browser tools are linked above.
 
-[SessTrace](https://github.com/abdullahzarshaid/sesstrace) provides evidence-first replay checks for withdrawal of session authority. It includes a synthetic laboratory, replay driver, evaluator and audit workflow. Use only in an authorized laboratory or explicitly permitted scope and read the repository's limitations. [Open the tool project page](https://abdullahzarshaid.github.io/sesstrace/).
+### Assessment evidence and release
 
-This entry describes the released tool, version 3.2.0. The related article was published in Information on 1 December 2026: [doi.org/10.3390/info17121233](https://doi.org/10.3390/info17121233).
+- **Assessment Release Review (VerdictWeave).** Checks scope and version-specific approvals. Replacing approved evidence reopens manual review.
+- **Evidence Version Review for Burp Suite.** Displays current and stale review status from a manifest. The same JAR passed menu install, fictional TSV import and unload in Professional and Community editions on Windows.
+- **Evidence Version Review for WordPress.** Reviews the same manifest in an administrator’s browser. The GPL-2.0-or-later ZIP passed static and runtime Plugin Check.
 
-## Tools & technology
+### Cloud and identity
 
-**Build & automate**
+- **Cloud Access Review.** Compares an access inventory with recorded reviews. The sample drops from 70% to 60% verified coverage after a grant changes.
 
-<p>
-  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="64" height="64" alt="Python" title="Python"></a> &nbsp;
-  <a href="https://learn.microsoft.com/powershell/"><img src="https://skillicons.dev/icons?i=powershell&amp;theme=dark" width="64" height="64" alt="PowerShell" title="PowerShell"></a> &nbsp;
-  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash&amp;theme=dark" width="64" height="64" alt="Bash" title="Bash"></a> &nbsp;
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="64" height="64" alt="Git" title="Git"></a>
-</p>
+### Session security and IoT research
 
-[Python](https://www.python.org/) · [PowerShell](https://learn.microsoft.com/powershell/) · [Bash](https://www.gnu.org/software/bash/) · [Git](https://git-scm.com/)
+- **Session Revocation Timeline.** Compares recorded authorization decisions by checkpoint across two services.
+- **FARIDA Table Reproduction.** Recalculates packet-delivery means from the 30 thesis measurements. [Reproduction notes](research/farida.md#reproduce-the-table-summary)
 
-**Platforms & environments**
+### Privacy and service resilience
 
-<p>
-  <a href="https://www.kali.org/"><img src="https://skillicons.dev/icons?i=kali&amp;theme=dark" width="64" height="64" alt="Kali Linux" title="Kali Linux"></a> &nbsp;
-  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="64" height="64" alt="Linux" title="Linux"></a> &nbsp;
-  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="64" height="64" alt="Docker" title="Docker"></a> &nbsp;
-  <a href="https://azure.microsoft.com/"><img src="https://skillicons.dev/icons?i=azure&amp;theme=dark" width="64" height="64" alt="Microsoft Azure" title="Microsoft Azure"></a>
-</p>
+- **Deletion Evidence Review.** Matches expected systems to deletion confirmations, overdue evidence and active retention exceptions.
+- **Service Continuity Comparison.** Compares completion and retry counts in two recorded runs against an explicit recovery threshold.
 
-[Kali Linux](https://www.kali.org/) · [Linux](https://www.kernel.org/) · [Docker](https://www.docker.com/) · [Microsoft Azure](https://azure.microsoft.com/)
+## SIVP Evidence Correlator
 
-**Security assessment & analysis**
+This standalone local companion to the FAST SIVP research compares reviewed signals across fictional products. It distinguishes clear and pending reviews from missing observations. The source package includes a sample, tests and table or JSON output.
 
-<p>
-  <a href="https://portswigger.net/burp"><img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="64" height="64" alt="Burp Suite" title="Burp Suite"></a> &nbsp;
-  <a href="https://nmap.org/"><img src="https://nmap.org/images/nmap-logo-64px.svg" width="64" height="64" alt="Nmap" title="Nmap"></a> &nbsp;
-  <a href="https://www.wireshark.org/"><img src="https://cdn.simpleicons.org/wireshark/1679A7" width="64" height="64" alt="Wireshark" title="Wireshark"></a> &nbsp;
-  <a href="https://www.metasploit.com/"><img src="https://cdn.simpleicons.org/metasploit/2596CD" width="64" height="64" alt="Metasploit" title="Metasploit"></a>
-</p>
+## Contact
 
-[Burp Suite](https://portswigger.net/burp) · [Nmap](https://nmap.org/) · [Wireshark](https://www.wireshark.org/) · [Metasploit](https://www.metasploit.com/)
+[Personal website](https://www.abdullahzarshaid.com/) · [LinkedIn](https://www.linkedin.com/in/abdullahbinzarshaid/) · [ORCID](https://orcid.org/0009-0000-8354-5177) · [Email](mailto:abdullahbinzarshaid@gmail.com)
 
-Also in the assessment workflow: **[Greenbone / OpenVAS](https://www.greenbone.net/en/)** and **[Active Directory](https://learn.microsoft.com/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview)**.
-
----
-
-## How I approach the work
-
-- **Evidence before conclusions.** Keep observations, interpretations and confirmed impact distinct.
-- **Clear scope.** Assess only authorized systems; keep private engagement material out of public examples.
-- **Useful artifacts.** Prefer inspectable Python and PowerShell, documented limits and reproducible examples.
-
-## Across the security lifecycle
-
-- **Assess & investigate:** Web and API security; network and wireless assessment; Windows, Active Directory and cloud configuration.
-- **Govern & improve:** Information-security governance; risk assessment; control mapping; evidence quality and remediation tracking.
-- **Teach & research:** Corporate training; practical labs; assessment methodology; reproducible security research.
-
-Teaching materials retain contributor credit. Research entries identify their coauthors, publication status and evidence limits.
-
-## Useful community resources
-
-[OWASP](https://owasp.org/) · [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) ·
-[MITRE ATT&CK](https://attack.mitre.org/) · [PortSwigger Web Security Academy](https://portswigger.net/web-security)
-
-These are independent third-party resources, not my projects or endorsements of my work.
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/abdullahbinzarshaid) · [Website](https://www.abdullahzarshaid.com/) · [ORCID](https://orcid.org/0009-0000-8354-5177) · [Email](mailto:abdullahbinzarshaid@gmail.com)
-
-For a tool issue, please use its repository's issue tracker with a **synthetic, sanitized example**, never live credentials or client evidence.
+For a tool issue, share a synthetic example in the project’s issue tracker.

@@ -1,14 +1,18 @@
 # FARIDA: Controller-assisted security for low-power IoT routing
 
-**Abdullah Bin Zarshaid · MSc thesis project · FAST-NUCES, Karachi**
+**Abdullah Bin Zarshaid · MSc research project**
 
 **FARIDA** stands for **Fast Accurate Robust Intrusion Detection Application**, the name given to the prototype in the thesis.
 
 In a low-power IoT network, each sensor sees only part of the network. In my MSc thesis, I explored whether a software-defined controller could combine those observations, support routing decisions, and share a response without moving all of the analysis onto the sensors. The result was FARIDA, a research prototype built on an SDN-WISE-derived stack.
 
+The thesis compared three simulated network layouts. Average packet delivery was **99.0% in the single-hop mesh**, **73.1% in the first multi-hop layout** and **79.7% in the second** under the reported settings. These figures describe packet delivery in the simulation. The original evaluation did not establish detection accuracy.
+
+[Original topology figures](#original-thesis-topologies) · [What I built](#what-i-built-and-evaluated) · [Data and reproduction](#reproduce-the-table-summary) · [Research portfolio](README.md)
+
 ## Original thesis topologies
 
-I earned an **A in MS Thesis II (CS592)** at FAST-NUCES, Karachi. These diagrams are the original scenario figures embedded in the final thesis. They show how the controller, sink and sensor motes were arranged for comparison. The placements in individual Cooja simulations could differ from the drawings.
+The original thesis figures show where the controller, sink and sensor motes sit in the three designs. Individual Cooja simulations could use different mote placements.
 
 ![Original single-hop mesh scenario diagram from the thesis](topologies/farida-topology-7-2.png)
 
@@ -40,7 +44,7 @@ flowchart LR
     C --> D["Network response<br/>Simulated enforcement"]
 ```
 
-Conceptual view adapted from the thesis. SDN-WISE, Contiki and Cooja are upstream projects. FARIDA was the thesis prototype on top of that foundation. [SDN-WISE original research](https://www.iris.unict.it/handle/20.500.11769/73380) · [Contiki and Cooja](https://github.com/contiki-os/contiki/wiki/An-Introduction-to-COOJA)
+Conceptual view adapted from the thesis. SDN-WISE, Contiki and Cooja are upstream projects. FARIDA was the thesis prototype on top of that foundation. [SDN-WISE original research](https://hdl.handle.net/20.500.11769/73380) · [Contiki and Cooja](https://github.com/contiki-os/contiki/wiki/An-Introduction-to-COOJA)
 
 ## How a low-power IoT network routes traffic
 
@@ -85,9 +89,27 @@ Table 8.2 reports packet delivery for **eight simulated Tmote Sky motes**, **30-
 
 | Simulated topology | Mean packet delivery | Observed range |
 | --- | ---: | ---: |
-| Single-hop mesh | 99.0% | 97.61% to 100.00% |
-| Multi-hop arrangement 1 | 73.1% | 68.09% to 77.14% |
-| Multi-hop arrangement 2 | 79.7% | 73.80% to 82.38% |
+| Single-hop mesh | 98.995% | 97.61% to 100.00% |
+| Multi-hop arrangement 1 | 73.092% | 68.09% to 77.14% |
+| Multi-hop arrangement 2 | 79.677% | 73.80% to 82.38% |
+
+The text below the original table describes the two multi-hop means as 65% to 75%. The second column of multi-hop results gives a mean of 79.677% when calculated from the ten listed values. Figure 7.4 also shows a four-hop path, while the nearby text gives conflicting hop counts. A fresh simulation would need to record the actual paths and link each run to the exact scenario, controller and firmware revisions.
+
+### Reproduce the table summary
+
+Run this command from the repository root with Python 3.11 or later:
+
+```text
+python -B research/farida_summary.py research/farida-table-8-2.json
+```
+
+The [Python calculator](farida_summary.py) reads the [Table 8.2 transcription](farida-table-8-2.json) and reports the count, mean and observed range for each topology. It recalculates the summary from the reported percentages. A Cooja rerun, packet-weighted aggregate and detection accuracy require separate evidence.
+
+```text
+Single-hop mesh       10 observations   98.995% mean
+Multi-hop layout 1    10 observations   73.092% mean
+Multi-hop layout 2    10 observations   79.677% mean
+```
 
 ### Handling ordinary topology changes
 
@@ -105,6 +127,6 @@ My follow-on research proposal explored energy-efficient IoT security using mach
 
 ## Thesis and source notes
 
-Abdullah Bin Zarshaid. *Secure Centralized SD-IoT Routing in IoT Based Network*. MSc thesis, FAST-NUCES, Karachi. Based on the archived final submission. See Chapter 6 for the FARIDA design, Chapter 7 Figures 7.2 to 7.4 for the scenario layouts, and Chapter 8 Tables 8.1 and 8.2 for convergence and packet delivery (printed pages 89 and 90).
+Abdullah Bin Zarshaid. *Secure Centralized SD-IoT Routing in IoT Based Network*. MSc thesis, FAST-NUCES. See Chapter 6 for the FARIDA design, Chapter 7 Figures 7.2 to 7.4 for the scenario layouts, and Chapter 8 Tables 8.1 and 8.2 for convergence and packet delivery (printed pages 89 and 90).
 
 [FARIDA on my personal website](https://www.abdullahzarshaid.com/work/farida/) · [Personal research portfolio](https://www.abdullahzarshaid.com/research/)
