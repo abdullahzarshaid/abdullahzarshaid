@@ -26,11 +26,11 @@ My personal site is [abdullahzarshaid.com](https://www.abdullahzarshaid.com/). T
 
 My proposal, *Improper Enforcement of Explicit Session Termination*, inspired and contributed to **[CWE-1464: Improper Session Invalidation](https://cwe.mitre.org/data/definitions/1464.html)**. The official CWE content history acknowledges my contribution. CWE Version 5.0 was published on 28 October 2026; the CWE Team confirmed inclusion in the [original submission discussion](https://github.com/CWE-CAPEC/CWE-Content-Development-Repository/issues/224) on 23 November 2026. Submission reference: **ES2609-7b54439f**.
 
-**Accepted journal manuscript**
+**Published journal article**
 
-*Lifecycle Conditions in CWE-613 Disclosures: A Reproducible, Evidence-Linked Characterisation* was accepted by **Information** on **24 November 2026**. Authors, in credited order: Abdullah Bin Zarshaid; Shahbaz Akhtar Siddiqui; Ayesha Khaliq; Ghufran Ahmed; Fasee Ullah; Shahid Kamal.
+*Lifecycle Conditions in CWE-613 Disclosures: A Reproducible, Evidence-Linked Characterisation* was published in **Information** 2026, 17(12), 1233, on **1 December 2026**: [doi.org/10.3390/info17121233](https://doi.org/10.3390/info17121233). Authors, in credited order: Abdullah Bin Zarshaid; Shahbaz Akhtar Siddiqui; Ayesha Khaliq; Ghufran Ahmed; Fasee Ullah; Shahid Kamal.
 
-This research examines how session-lifecycle conditions are described in vulnerability disclosures and connects those interpretations to reproducible follow-up testing. Acceptance is distinct from final journal publication. [Research summary and current details](https://www.abdullahzarshaid.com/research/#lifecycle).
+This research examines how session-lifecycle conditions are described in vulnerability disclosures and connects those interpretations to reproducible follow-up testing. The article is open access. [Research summary and current details](https://www.abdullahzarshaid.com/research/#lifecycle).
 
 **FARIDA · MSc research in IoT routing security**
 
@@ -59,7 +59,7 @@ I voluntarily build and share free tools, original GRC working resources and pra
 - **Readiness and browser tools:** [Security and Compliance Self-Assessment](https://github.com/abdullahzarshaid/security-assessment-tools), with stated learning and readiness limits.
 - **GRC working resources:** [GRC Documentation Kit](https://github.com/abdullahzarshaid/grc-documentation-kit) and [GRC Excel Starter Templates](https://github.com/abdullahzarshaid/grc-excel-templates). Templates require adaptation and do not establish compliance or certification.
 - **Assessment and evidence tooling:** [PostureKit](https://github.com/abdullahzarshaid/posturekit) and [EvidenceGate](https://github.com/abdullahzarshaid/evidencegate), with inspectable workflows and project documentation.
-- **Reproducible research tooling:** [SessTrace](https://github.com/abdullahzarshaid/sesstrace), for explicitly authorized session-authority replay checks. Tool availability is separate from the related manuscript's publication status.
+- **Reproducible research tooling:** [SessTrace](https://github.com/abdullahzarshaid/sesstrace), for explicitly authorized session-authority replay checks. The related article is published in Information (2026, 17(12), 1233).
 - **Learning and methodology:** [Ethical Hacking Labs](https://github.com/abdullahzarshaid/ethical-hacking-labs) and [Network Security Assessment Handbook](https://github.com/abdullahzarshaid/network-security-assessment-handbook), retaining contributor credits.
 
 These are self-directed, unpaid personal contributions. They do not imply a formal volunteer appointment, accreditation or endorsement. Use tools only within an explicitly authorized scope and read each project's limitations.
@@ -68,7 +68,7 @@ These are self-directed, unpaid personal contributions. They do not imply a form
 
 [SessTrace](https://github.com/abdullahzarshaid/sesstrace) provides evidence-first replay checks for withdrawal of session authority. It includes a synthetic laboratory, replay driver, evaluator and audit workflow. Use only in an authorized laboratory or explicitly permitted scope and read the repository's limitations. [Open the tool project page](https://abdullahzarshaid.github.io/sesstrace/).
 
-This entry describes the released tool. The related manuscript was accepted by Information on 24 November 2026; journal publication is a separate milestone.
+This entry describes the released tool, version 3.2.0. The related article was published in Information on 1 December 2026: [doi.org/10.3390/info17121233](https://doi.org/10.3390/info17121233).
 
 ## Tools & technology
 
