@@ -10,6 +10,7 @@ I lead work in application and API security, cloud and identity, network assessm
 
 ## Featured work
 
+- **Published research and SessTrace.** First author of a peer-reviewed study of 609 session-lifecycle disclosure records, with a versioned research software artifact. [Published paper and DOI](https://doi.org/10.3390/info17121233) · [SessTrace study release](https://github.com/abdullahzarshaid/sesstrace/releases/tag/v3.1.1)
 - **MITRE CWE-1464.** MITRE credits my proposal on explicit session termination as a contribution to *Improper Session Invalidation*. [Official acknowledgment](https://cwe.mitre.org/data/definitions/1464.html) · [Original submission](https://github.com/CWE-CAPEC/CWE-Content-Development-Repository/issues/224)
 - **FARIDA.** I built and evaluated a controller-assisted security prototype for low-power IoT routing. Explore the original topology diagrams, the design and the packet-delivery results. [Case study and evidence](research/farida.md)
 - **PostureKit.** A Python and PowerShell toolkit for Windows, Active Directory and wireless posture assessment. Sample records show what the checks verify and where an analyst needs more evidence. [Repository](https://github.com/abdullahzarshaid/posturekit) · [Examples](https://github.com/abdullahzarshaid/posturekit/tree/main/examples)
@@ -46,7 +47,6 @@ I lead work in application and API security, cloud and identity, network assessm
 
 ## Research and contributions
 
-- **Published session security research.** I am the first author of *Lifecycle Conditions in CWE-613 Disclosures: A Reproducible, Evidence-Linked Characterisation* in *Information*. The study links analysis of 609 NVD records to reproducible test selection. [Published paper and DOI](https://doi.org/10.3390/info17121233)
 - **SessTrace.** Open-source research software for reviewing session invalidation in controlled environments. The paper documents v3.1.1. GitHub lists v3.2.0 as the maintained release. [Study version v3.1.1](https://github.com/abdullahzarshaid/sesstrace/releases/tag/v3.1.1) · [Maintained release v3.2.0](https://github.com/abdullahzarshaid/sesstrace/releases/tag/v3.2.0)
 - **FARIDA methods.** The study used a Java controller and Contiki nodes in Cooja. The case study shows the original topologies and includes data and a calculator for the packet-delivery means. [Topology and methods](research/farida.md) · [Recalculate the thesis results](research/farida.md#reproduce-the-table-summary)
 
