@@ -2,13 +2,13 @@
 
 ## Session security
 
-[**Published article in Information**](https://doi.org/10.3390/info17121233). *Lifecycle Conditions in CWE-613 Disclosures: A Reproducible, Evidence-Linked Characterisation* links a review of 609 NVD records to reproducible test selection for session lifecycle conditions. Published 1 December 2026, 17(12), article 1233.
+[**First-author publication in Information**](https://doi.org/10.3390/info17121233). *Lifecycle Conditions in CWE-613 Disclosures: A Reproducible, Evidence-Linked Characterisation* links a review of 609 NVD records to reproducible test selection for session lifecycle conditions. Published 1 December 2026, 17(12), article 1233.
 
 Authors in credited order: Abdullah Bin Zarshaid, Shahbaz Akhtar Siddiqui, Ayesha Khaliq, Ghufran Ahmed, Fasee Ullah and Shahid Kamal.
 
 [**MITRE CWE-1464 contribution**](https://cwe.mitre.org/data/definitions/1464.html). The official entry acknowledges my proposal on explicit session termination as a contribution to *Improper Session Invalidation*. [Original submission](https://github.com/CWE-CAPEC/CWE-Content-Development-Repository/issues/224)
 
-## FARIDA · IoT routing security
+## FARIDA · 2019 MSc thesis in IoT routing security
 
 [**FARIDA case study**](farida.md). I built a controller-assisted security prototype and studied routing behaviour in three Cooja network layouts. The case study includes the original topology figures, the SDN-WISE and Contiki foundations, and the scope of the experiments.
 
