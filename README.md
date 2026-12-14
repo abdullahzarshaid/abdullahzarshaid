@@ -2,24 +2,24 @@
 
 # Abdullah Bin Zarshaid
 
-**Security Researcher & Cybersecurity Manager**
+**Cybersecurity researcher, penetration tester and cybersecurity manager**
 
-I lead work in application and API security, cloud and identity, network assessment, and GRC. I share research, tools and training that show how I document scope, test controls and review evidence.
+I lead and perform authorized security assessments across web applications, APIs, cloud and infrastructure. Since 2016, my work has spanned infrastructure operations, penetration testing and assessment leadership. My research uses reproducible evidence to study authorization, session lifecycle behaviour and networked systems.
 
 [Security practice](#security-practice) · [Research portfolio](research/README.md) · [Training and community](#training-and-community) · [Personal website](https://www.abdullahzarshaid.com/)
 
 ## Featured work
 
-- **Published research and SessTrace.** First author of a peer-reviewed study of 609 session-lifecycle disclosure records, with a versioned research software artifact. [Published paper and DOI](https://doi.org/10.3390/info17121233) · [SessTrace study release](https://github.com/abdullahzarshaid/sesstrace/releases/tag/v3.1.1)
+- **First-author research in *Information*, December 2026.** I developed SessTrace and led an empirical study of 609 public vulnerability records. The paper and versioned artifact show how we recorded uncertainty and reproduced the selected comparisons. [Published paper and DOI](https://doi.org/10.3390/info17121233) · [SessTrace study release](https://github.com/abdullahzarshaid/sesstrace/releases/tag/v3.1.1)
 - **MITRE CWE-1464.** MITRE credits my proposal on explicit session termination as a contribution to *Improper Session Invalidation*. [Official acknowledgment](https://cwe.mitre.org/data/definitions/1464.html) · [Original submission](https://github.com/CWE-CAPEC/CWE-Content-Development-Repository/issues/224)
-- **FARIDA.** I built and evaluated a controller-assisted security prototype for low-power IoT routing. Explore the original topology diagrams, the design and the packet-delivery results. [Case study and evidence](research/farida.md)
-- **PostureKit.** A Python and PowerShell toolkit for Windows, Active Directory and wireless posture assessment. Sample records show what the checks verify and where an analyst needs more evidence. [Repository](https://github.com/abdullahzarshaid/posturekit) · [Examples](https://github.com/abdullahzarshaid/posturekit/tree/main/examples)
+- **FARIDA, 2019 MSc thesis.** I built a Java controller-assisted security prototype for low-power IoT routing and evaluated three Cooja topologies. The archive contains original diagrams, 30 thesis-table observations and a calculator for the reported means. [Case study and evidence](research/farida.md)
+- **Hands-on assessment and review.** A fictional application assessment shows how I review scope, findings, supporting evidence and remediation before release. [Assessment case study](https://www.abdullahzarshaid.com/work/security-report-review)
 
 ## Security practice
 
 ### Application and API security
 
-- **Application security report review.** Three fictional findings show how I check scope, evidence, severity and remediation before release. [Review the case study](https://www.abdullahzarshaid.com/work/security-report-review/)
+- **Application security report review.** Three fictional findings show how I check scope, evidence, severity and remediation before release. [Review the case study](https://www.abdullahzarshaid.com/work/security-report-review)
 - **Threat Model Studio.** Map components and trust boundaries, assign validation work and export an editable model or review report. [Open the studio](https://www.abdullahzarshaid.com/tools/threat-model/)
 - **Assessment Planner.** Define an assessment’s authorized scope and plan what evidence to collect. [Open the planner](https://www.abdullahzarshaid.com/planner/)
 - **Authorization Test Planner.** Turn expected access decisions into a structured review plan. [Open the planner](https://www.abdullahzarshaid.com/tools/access-plan/)
@@ -29,6 +29,7 @@ I lead work in application and API security, cloud and identity, network assessm
 
 ### Cloud, identity and networks
 
+- **PostureKit.** A Python and PowerShell toolkit for Windows, Active Directory and wireless posture assessment. Sample records show what the checks verify and where an analyst needs more evidence. [Repository](https://github.com/abdullahzarshaid/posturekit) · [Examples](https://github.com/abdullahzarshaid/posturekit/tree/main/examples)
 - **Cloud and Identity Readiness.** Review control evidence for cloud access, logging and operational response. [Open the assessment](https://www.abdullahzarshaid.com/assessments/cloud/)
 - **Privileged Access Readiness.** Identify evidence gaps in privileged account governance. [Open the assessment](https://www.abdullahzarshaid.com/assessments/identity/)
 - **Network Security Assessment Handbook.** Plan an assessment, connect observations to protocol behavior and document the limits of a finding. [Read the handbook](https://abdullahzarshaid.github.io/network-security-assessment-handbook/handbook.html) · [Source and examples](https://github.com/abdullahzarshaid/network-security-assessment-handbook)
@@ -39,7 +40,7 @@ I lead work in application and API security, cloud and identity, network assessm
 - **EvidenceGate.** A local verifier for evidence integrity, capture structure, scope and CVSS inputs. [Repository](https://github.com/abdullahzarshaid/evidencegate) · [Example packages](https://github.com/abdullahzarshaid/evidencegate/tree/main/examples)
 - **SHA-256 Workbench.** Calculate a fingerprint so a reviewer can compare the exact evidence version. [Open the workbench](https://www.abdullahzarshaid.com/tools/hash/)
 - **Evidence Sufficiency Lab.** Decide which fictional evidence supports a control claim and what still needs review. [Open the lab](https://www.abdullahzarshaid.com/evidence-lab/)
-- **Vendor assurance case study.** Weigh fictional supplier evidence, record a decision and identify claims that need verification. [Read the case](https://www.abdullahzarshaid.com/work/vendor-assurance/)
+- **Vendor assurance case study.** Weigh fictional supplier evidence, record a decision and identify claims that need verification. [Read the case](https://www.abdullahzarshaid.com/work/vendor-assurance)
 - **Security and Compliance Self-Assessment.** Fifteen free readiness assessments and five browser tools covering areas such as NIST CSF, ISO 27001, SOC 2, cloud and incident response. [Repository](https://github.com/abdullahzarshaid/security-assessment-tools) · [Open the assessments](https://abdullahzarshaid.github.io/security-assessment-tools/)
 - **Risk Prioritization Canvas.** Record a risk decision, its rationale and the action owner. [Open the canvas](https://www.abdullahzarshaid.com/tools/risk/)
 - **Security Roadmap.** Translate assessment gaps into target outcomes, owners and evidence needs. [Open the roadmap](https://www.abdullahzarshaid.com/roadmap/)
